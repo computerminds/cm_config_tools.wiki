@@ -4,6 +4,8 @@ D8 projects currently using cm_config_tools / related config approaches:
 
 * Niquesa (multibucket, HEAD)
 * SPX (multibucket, HEAD, although just using the install profile as 'the' single bucket of config)
+* [new-drupal-project-template](https://github.com/computerminds/new-drupal-project-template) (multibucket, HEAD)
+
 * _Not_ Oiko (which uses features and/or config_devel)
 * _Not_ BT3 or IAPC (which uses features, AFAIK)
-* _Not_ Roberts
+* _Not_ Roberts (that's D7)
