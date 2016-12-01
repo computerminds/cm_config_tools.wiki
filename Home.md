@@ -2,8 +2,8 @@ Welcome to the cm_config_tools wiki!
 
 D8 projects currently using cm_config_tools / related config approaches:
 
-* Niquesa (multibucket, HEAD)
-* SPX (multibucket, HEAD, although just using the install profile as 'the' single bucket of config)
+* Niquesa (d.o/8.x-1.x, HEAD, using multiple buckets)
+* SPX (multibucket, HEAD, mostly just using the install profile as 'the' single bucket of config, but each theme also has their own small bucket)
 * [new-drupal-project-template](https://github.com/computerminds/new-drupal-project-template) (multibucket, HEAD)
 * Oiko (multibucket, HEAD, although just using the install profile as 'the' single bucket of config. Used to use features and/or config_devel.)
 
